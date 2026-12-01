@@ -36,14 +36,14 @@
   "homepage": "https://github.com/OliverDudgeon/zotero-named-annotations",
   "dependencies": {
     "minimist": "^1.2.8",
-    "zotero-plugin-toolkit": "^2.0.3"
+    "zotero-plugin-toolkit": "^6.0.0"
   },
   "devDependencies": {
     "@types/node": "^18.13.0",
     "compressing": "^1.7.0",
     "concurrently": "^8.2.2",
     "cross-env": "^7.0.3",
-    "esbuild": "^0.16.17",
+    "esbuild": "^0.28.2",
     "release-it": "^15.6.0",
     "replace-in-file": "^6.3.5",
     "typescript": "^5.3.3",

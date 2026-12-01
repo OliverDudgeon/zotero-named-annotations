@@ -34,6 +34,8 @@ async function startup({ id, version, resourceURI, rootURI }, reason) {
   // Global variables for plugin code
   const ctx = {
     rootURI,
+    Zotero,
+    setTimeout,
   };
   ctx._globalThis = ctx;
 

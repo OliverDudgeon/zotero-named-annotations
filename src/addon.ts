@@ -1,4 +1,4 @@
-import { ReaderTool } from "zotero-plugin-toolkit/dist/tools/reader";
+import { ReaderTool } from "zotero-plugin-toolkit";
 import hooks from "./hooks";
 
 class Addon {
